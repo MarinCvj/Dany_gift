@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Merry Christmas, Dany</title>
+
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Grandstander:wght@600;800&family=Playpen+Sans:wght@400;600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-mood="ask" data-scene="ask">
+
+<div id="world" aria-hidden="true">
+  <svg id="lights"></svg>
+  <svg id="sleigh" viewBox="0 0 460 150">
+    <g fill="#4d0a14" stroke="#4d0a14" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M150 88Q230 60 330 74" fill="none" stroke-width="3"/>
+      <path d="M22 46Q18 104 60 106H138Q160 104 156 70Q140 86 118 76Q70 74 58 42Q40 28 22 46Z"/>
+      <path d="M20 128H160Q182 126 178 106M56 106V128M126 106V128" fill="none"/>
+      <circle cx="92" cy="38" r="15"/><path d="M72 76Q74 48 92 50Q112 52 114 76Z"/>
+      <ellipse cx="350" cy="76" rx="42" ry="19"/>
+      <path d="M380 70L402 36L420 40L430 50L414 56L396 82Z"/>
+      <path d="M322 86L302 108L286 104M334 90L322 118L306 120M374 88L398 104L416 96M366 90L384 116L402 116" fill="none"/>
+      <path d="M404 36Q396 20 402 6M399 20L386 12M410 36Q412 20 424 12" fill="none" stroke-width="4"/>
+      <path d="M310 68L300 58" fill="none"/>
+    </g>
+    <path d="M77 32Q92 4 112 22L122 34L106 32Z" fill="#fff8ee"/>
+    <circle cx="432" cy="48" r="7" fill="#ffc94d"/>
+  </svg>
+  <svg id="hills" viewBox="0 0 1200 400" preserveAspectRatio="none">
+    <path d="M0 190Q200 60 430 170T860 120T1200 180V400H0Z" fill="var(--far)"/>
+    <g id="firs"></g>
+    <path d="M0 290Q300 190 620 270T1200 230V400H0Z" fill="#f3dfd2"/>
+  </svg>
+
+  <svg id="deer" viewBox="0 0 300 330">
+    <path d="M62 330Q58 214 150 210Q242 214 238 330Z" fill="#b9753f"/>
+    <path d="M106 330Q104 250 150 246Q196 250 194 330Z" fill="#f0cfa2"/>
+    <g class="head">
+      <g fill="none" stroke="#5b3220" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M118 84Q92 62 90 14M92 46Q66 44 54 22M106 68Q80 74 62 62"/>
+        <path d="M182 84Q208 62 210 14M208 46Q234 44 246 22M194 68Q220 74 238 62"/>
+      </g>
+      <path d="M88 116Q38 88 28 116Q46 146 92 138Z" fill="#b9753f"/><path d="M80 120Q50 106 42 118Q56 134 84 132Z" fill="#eeb39b"/>
+      <path d="M212 116Q262 88 272 116Q254 146 208 138Z" fill="#b9753f"/><path d="M220 120Q250 106 258 118Q244 134 216 132Z" fill="#eeb39b"/>
+      <path d="M150 74Q218 74 216 142Q212 226 150 228Q88 226 84 142Q82 74 150 74Z" fill="#cf8a4f"/>
+      <ellipse cx="150" cy="188" rx="50" ry="38" fill="#f0cfa2"/>
+      <g class="m ask">
+        <circle cx="120" cy="134" r="15" fill="#fff"/><circle cx="180" cy="134" r="15" fill="#fff"/>
+        <g class="pupils"><circle cx="120" cy="134" r="8" fill="#2b120c"/><circle cx="180" cy="134" r="8" fill="#2b120c"/></g>
+        <path d="M130 200Q150 216 170 200" fill="none" stroke="#5b3220" stroke-width="5" stroke-linecap="round"/>
+      </g>
+      <g class="m happy" stroke="#2b120c" stroke-width="6" stroke-linecap="round" fill="none">
+        <path d="M106 138Q120 118 134 138M166 138Q180 118 194 138"/>
+        <path d="M126 196Q150 200 174 196Q170 222 150 222Q130 222 126 196Z" fill="#8f1523" stroke="none"/>
+      </g>
+      <g class="m sad">
+        <circle cx="120" cy="138" r="15" fill="#fff"/><circle cx="180" cy="138" r="15" fill="#fff"/>
+        <circle cx="121" cy="144" r="8" fill="#2b120c"/><circle cx="179" cy="144" r="8" fill="#2b120c"/>
+        <path d="M100 122L128 110M200 122L172 110M132 212Q150 194 168 212" fill="none" stroke="#5b3220" stroke-width="6" stroke-linecap="round"/>
+        <path class="tear" d="M108 152q-9 14 0 18q9 -4 0 -18Z" fill="#a9dcff"/><path class="tear b" d="M192 152q-9 14 0 18q9 -4 0 -18Z" fill="#a9dcff"/>
+      </g>
+      <circle cx="150" cy="172" r="19" fill="#e0263a"/><ellipse cx="143" cy="165" rx="6" ry="4" fill="#ff9aa5"/>
+    </g>
+    <path d="M88 218Q150 250 212 218L216 244Q150 276 84 244Z" fill="#14513f"/>
+    <path d="M178 250L206 242L216 306L186 312Z" fill="#14513f"/><path d="M184 282L212 276L214 290L186 296Z" fill="#fff8ee"/>
+  </svg>
+  <svg id="front" viewBox="0 0 1200 150" preserveAspectRatio="none"><path d="M0 60Q260 0 600 40T1200 20V150H0Z" fill="#fff8ee"/></svg>
+  <canvas id="sky"></canvas>
+</div>
+
+<main>
+  <section id="s-ask">
+    <h1 id="q" tabindex="-1">Do you want to be my raindeer?</h1>
+    <div class="row"><button id="yes">Yes!</button><span id="slot"><button id="no">No</button></span></div>
+    <p id="say" role="status"></p>
+  </section>
+
+  <section id="s-why" hidden>
+    <h1 tabindex="-1">Why not, do you het mi?</h1>
+    <form id="f">
+      <textarea id="why" maxlength="600" aria-label="Your reason" placeholder="I het you because…"></textarea>
+      <p id="err" role="status" hidden style="margin:0;font-weight:600">You can't leave it empty. I need a reason.</p>
+      <div class="row"><button>Send my reason</button><button type="button" class="plain" id="changed">Wait, I meant yes</button></div>
+    </form>
+  </section>
+
+  <section id="s-yes" hidden>
+    <h1 tabindex="-1">You said yes!</h1>
+    <button id="env" hidden aria-label="Open the card"><i class="paper"></i><i class="pocket"></i><i class="flap"></i><i class="seal">
+      <svg width="30" viewBox="0 0 24 22" fill="#fff8ee"><path d="M12 22C-8 9 4-5 12 4C20-5 32 9 12 22Z"/></svg></i></button>
+    <p id="tap" hidden style="margin:0;font-weight:600">Something arrived for you. Open it.</p>
+  </section>
+
+  <section id="s-card" hidden>
+    <div id="sadtop" class="row" style="flex-direction:column;gap:10px" hidden>
+      <svg id="face" viewBox="0 0 120 120" role="img" aria-label="Sad smiley"><circle cx="60" cy="60" r="54" fill="#ffc94d"/><path d="M28 44L46 36M92 44L74 36" stroke="#5b3220" stroke-width="5" stroke-linecap="round"/><circle cx="42" cy="54" r="7" fill="#3b1a12"/><circle cx="78" cy="54" r="7" fill="#3b1a12"/><path d="M38 90Q60 66 82 90" fill="none" stroke="#3b1a12" stroke-width="6" stroke-linecap="round"/><path class="tear" d="M38 62q-9 14 0 18q9 -4 0 -18Z" fill="#4aa8e8"/><path class="tear b" d="M82 62q-9 14 0 18q9 -4 0 -18Z" fill="#4aa8e8"/></svg>
+      <p id="reason"></p>
+      <p style="margin:0;font-weight:600">Okay… you still get your card.</p>
+    </div>
+    <article><h2 id="ct" tabindex="-1"></h2><p id="cx"></p><p class="sig" id="cs"></p></article>
+    <button id="again" style="background:var(--fir);color:var(--snow);font-size:18px">Start again</button>
+  </section>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
